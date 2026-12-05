@@ -1,0 +1,11 @@
+{
+  "name": "u-nightshift-ai-the-nightshift-tagline-contest-7041a675",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one tagline for Nightshift to /output/entry.txt: on-chain x402 counts, corrections published in public.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
